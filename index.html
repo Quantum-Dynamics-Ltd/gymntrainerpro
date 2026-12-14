@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gymn Multi Trainer Pro | Quantum Dynamics Ltd</title>
+<meta name="description" content="Gymn Multi Trainer Pro: a gym session trainer built on UBS (Universal Binding Service). Sets, reps and weights, timed sets, Bluetooth heart rate and gym machines, spoken commands, full script control, and remote use over the internet through a Cloudflare Tunnel and the UBS 64-bit HTTP server.">
+<link rel="canonical" href="https://quantum-dynamics-ltd.github.io/gymntrainerpro/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="alternate" type="text/markdown" title="LLM summary" href="https://quantum-dynamics-ltd.github.io/llms.txt">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Gymn Multi Trainer Pro",
+  "url": "https://quantum-dynamics-ltd.github.io/gymntrainerpro/",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "Windows",
+  "description": "Gym session trainer built on UBS (Universal Binding Service): sets, reps and weights, timed sets with rest countdown, Bluetooth heart rate and FTMS gym machines, spoken commands, script control, and remote use through a Cloudflare Tunnel and the UBS 64-bit HTTP server.",
+  "author": {"@type": "Organization", "name": "Quantum Dynamics Ltd", "url": "https://quantum-dynamics-ltd.github.io/"},
+  "isBasedOn": {"@type": "SoftwareApplication", "name": "UBS - Universal Binding Service", "url": "https://quantum-dynamics-ltd.github.io/iubss/"}
+}
+</script>
+<style>
+body{margin:0;font-family:"Segoe UI",Arial,sans-serif;background:#06183a;color:#fff;line-height:1.6}
+header,main,footer{max-width:820px;margin:0 auto;padding:0 24px}
+header{padding-top:40px}
+nav{font-size:.9rem;margin-bottom:24px}
+nav a{color:#b8c7e6}
+h1{margin:0 0 8px;font-size:2.2rem}
+.tag{margin:0 0 8px;color:#b8c7e6;font-size:1.1rem}
+h2{margin:40px 0 8px;font-size:1.35rem;border-bottom:1px solid #2b4f8f;padding-bottom:6px}
+ul{padding-left:22px}
+li{margin:4px 0}
+a{color:#7fb0ff}
+code,pre{font-family:Consolas,"Courier New",monospace;font-size:.9rem}
+code{background:#0d2a5c;padding:1px 5px;border-radius:4px}
+pre{background:#0d2a5c;border:1px solid #2b4f8f;border-radius:10px;padding:14px 16px;overflow-x:auto;line-height:1.45}
+pre code{background:none;padding:0}
+.words{color:#b8c7e6;font-size:.92rem}
+.card{display:block;margin:16px 0;padding:16px 20px;border-radius:12px;background:#0d2a5c;border:1px solid #2b4f8f;color:#fff;text-decoration:none}
+.card:hover,.card:focus{background:#123672;border-color:#3b82f6}
+.card b{display:block;font-size:1.1rem}
+.card span{color:#b8c7e6}
+footer{margin-top:48px;padding-bottom:40px;color:#7f93ba;font-size:.85rem}
+</style>
+</head>
+<body>
+<header>
+<nav><a href="/">Quantum Dynamics Ltd</a> &rsaquo; Gymn Multi Trainer Pro</nav>
+<h1>Gymn Multi Trainer Pro</h1>
+<p class="tag">A gym session trainer built on UBS, the Universal Binding Service. Run it at the gym, by voice, by script, or from anywhere over the internet.</p>
+</header>
+<main>
+
+<h2>What it does</h2>
+<ul>
+<li><b>Sessions:</b> a new session for today or any past date. Add single activities, activity sets or multi-activity sets, each with its sets, reps and kilograms.</li>
+<li><b>Timed sets:</b> Start times a set, Stop ends it and stores the total time and average heart rate. The rest countdown then runs and the next set is selected automatically.</li>
+<li><b>Fast entry:</b> tag, copy and paste reps and kilograms across later sets of the same activity, with an optional kilogram increment.</li>
+<li><b>Results:</b> totals, statistics and best performance, and weights carried forward to the activity defaults for next time.</li>
+<li><b>Activities:</b> an activity library with search, an anatomy view for each activity, and named sets for repeat workouts.</li>
+</ul>
+
+<h2>Heart rate and gym machines</h2>
+<ul>
+<li><b>Heart rate:</b> scans for Bluetooth heart rate devices, such as a Garmin watch broadcasting heart rate, connects to the one chosen and shows live bpm during every set.</li>
+<li><b>Gym machines:</b> scans for Bluetooth FTMS machines (bikes, rowers, treadmills, cross trainers and climbers), power meters, and cadence and running sensors. Several people can be on the same kind of machine, so the nearest machines are listed first and each person chooses their own.</li>
+<li><b>Live machine data:</b> time, power, cadence, speed, distance and heart rate are shown per set and recorded for playback.</li>
+</ul>
+
+<h2>Spoken commands and narration</h2>
+<p>Hands full? Say the command. The app listens for command words, including:</p>
+<p class="words">START &middot; STOP &middot; NEW ACTIVITIES SET &middot; NEXT ACTIVITY &middot; PREVIOUS ACTIVITY &middot; REPS &middot; WEIGHT &middot; SET &middot; REST &middot; COPY REPS &middot; PASTE REPS &middot; SAVE SESSION &middot; CALCULATE TOTALS &middot; HEART RATE CONNECT &middot; SHOW PERFORMANCE &middot; DONE &middot; CANCEL &middot; and numbers</p>
+<p>Each step can be spoken back in the language chosen, English or Swedish for example. An auto narrator and trainer announce the activity, the set, the rest and the results as the session runs.</p>
+
+<h2>Script control with UBS</h2>
+<p>Every part of the app is a UBS script object, so a script, an AI agent or another program can run a whole session without the mouse:</p>
+<pre><code>gymntrainerpro.voice.language('sv');
+gymntrainerpro.voice.say('Leg press is added to the session.');
+a = trainerprotracker.addactivity('Leg Press');
+
+HRDEVICES.SCAN(8);                    // find heart rate devices
+HRDEVICES.CHOOSE('fenix 6X Sapphire');
+HRDEVICES.CONNECT();
+
+GYMNMACHINES.DEVICETYPES('bike,power');
+GYMNMACHINES.SCAN(8);                 // find gym machines
+GYMNMACHINES.CHOOSE('JUSTO');
+GYMNMACHINES.CONNECT();
+
+s = trainerprotracker.start('next');  // the first set not done, started
+s = trainerprotracker.stop();</code></pre>
+<ul>
+<li><code>trainerprotracker</code>: the session: add activities, select rows, start, stop, skip rest, read any field.</li>
+<li><code>HRDEVICES</code>: heart rate scan, choose, connect, disconnect and state.</li>
+<li><code>GYMNMACHINES</code>: machine scan, choose, connect, disconnect and state.</li>
+<li><code>gymntrainerpro.voice</code>: the spoken language and what is said.</li>
+</ul>
+<p>Scripts run from the command line at start-up, from window events, or as timed tasks while a session is running.</p>
+
+<h2>Run it from anywhere</h2>
+<p>Gymn Multi Trainer Pro runs over the internet through a <b>Cloudflare Tunnel</b> and the <b>UBS 64-bit HTTP server</b>. Nothing on the gym computer is opened to the internet:</p>
+<ul>
+<li><b>The tunnel:</b> <code>cloudflared</code> on the gym computer connects out to Cloudflare. Requests arrive only on the server's own tunnel port.</li>
+<li><b>Sign-in:</b> Cloudflare Access signs in every request, and the server verifies the Access token and its own shared secret on each one.</li>
+<li><b>Jobs:</b> <code>POST /job/&lt;script&gt;</code> runs a UBS script that drives the app (start a session, add activities, start and stop sets), and <code>GET /job/&lt;n&gt;</code> returns the result.</li>
+<li><b>Telegram:</b> the UBS AI Agent takes plain-language requests from a Telegram bot and runs them through the same jobs.</li>
+</ul>
+<p>The same server also drives other Clarion applications on the computer, so one tunnel serves the whole office.</p>
+
+<h2>Requirements</h2>
+<ul>
+<li>Windows (32-bit application; runs on 64-bit Windows and on rugged tablets).</li>
+<li>Bluetooth Low Energy for heart rate devices and gym machines.</li>
+<li>A microphone for spoken commands.</li>
+<li>The Microsoft Visual C++ x86 redistributable 14.44 or later.</li>
+</ul>
+
+<h2>Built on UBS</h2>
+<a class="card" href="/iubss/"><b>UBS Services Guide &rarr;</b><span>The Universal Binding Service behind Gymn Multi Trainer Pro: every service, the script language and the 64-bit HTTP server.</span></a>
+<a class="card" href="/iubss/services/win64/http-job-server.html"><b>HTTP Job Server &rarr;</b><span>Post jobs over HTTP to run UBS scripts and agents.</span></a>
+<a class="card" href="/iubss/services/aiagent/index.html"><b>AI Agent UBSBindable &rarr;</b><span>Plain-language tasks, from a script, the HTTP job server or a Telegram bot.</span></a>
+
+</main>
+<footer>&copy; Quantum Dynamics Ltd. Gymn Multi Trainer Pro is a product of Quantum Dynamics Ltd.</footer>
+</body>
+</html>
