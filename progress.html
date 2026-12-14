@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Statistics and progress - Gymn Multi Trainer Pro</title>
+<meta name="description" content="Statistics in Gymn Multi Trainer Pro: the trainer statistician, Learn from every saved session, the last 7 days against the 7 before, best performance, extended View Info displays and the session audit.">
+<link rel="canonical" href="https://quantum-dynamics-ltd.github.io/gymntrainerpro/progress.html">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="./"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#c6ff3d"/><path d="M5 22h7l3-9 5 16 4-11 3 4h8" fill="none" stroke="#07090d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Gymn Multi Trainer Pro<small>Quantum Dynamics Ltd</small></span></a><button class="menu-btn" onclick="document.querySelector('.nav').classList.toggle('open')" aria-label="Menu">Menu</button><nav class="nav"><a href="./">Home</a><a href="sessions.html">Sessions</a><a href="activities.html">Activities</a><a href="heart-rate.html">Heart Rate</a><a href="machines.html">Machines</a><a href="voice.html">Voice</a><a href="trainer.html">Trainer</a><a href="progress.html" class="on">Progress</a><a href="scripting.html">Scripting</a><a href="remote.html">Remote</a><a href="setup.html">Setup</a></nav></div></header>
+<section class="hero small">
+<div class="wrap">
+<span class="eyebrow">Progress</span>
+<h1>Your history <span class="grad">drives your next workout</span></h1>
+<p class="lead">Every timed set teaches the program how you train: how long your sets take, your pace per rep and your heart rate on each activity. The next session starts from that knowledge.</p>
+</div>
+</section>
+
+<section>
+<div class="wrap split">
+<div>
+<span class="eyebrow">Learn</span>
+<h2 style="font-size:clamp(1.6rem,3vw,2.3rem);font-weight:850;margin:10px 0 16px">One button reads every session you have saved</h2>
+<p class="muted">The <b>Learn</b> tab of the Tools window reads every saved session on a worker thread of its own, so the app stays responsive. A set counts when it was timed for between 2 seconds and 1 hour, which leaves out a set started by mistake or left running.</p>
+<ul class="ticks">
+<li>Each activity keeps its sets timed, mean set time, standard deviation, pace (seconds per rep) and heart rate mean and peak</li>
+<li>Reps and kg still 0 on sets 1 to 5 are filled with the median of your past sets, or the mean</li>
+<li>When it finishes it reports: "N sessions, N sets, N activities, median"</li>
+</ul>
+</div>
+<div class="console"><div class="bar"><i></i><i></i><i></i><span>Learnt for Leg Press</span></div>
+<div class="body">
+<div class="readout">
+<div class="tm"><small>Sets timed</small><b>148</b></div>
+<div class="cd"><small>Mean set</small><b>46 s</b></div>
+<div><small>Std dev</small><b>4.5 s</b></div>
+<div class="pw"><small>Pace</small><b>3.8 s/rep</b></div>
+<div class="hr"><small>HR mean</small><b>121</b></div>
+<div class="hr"><small>HR peak</small><b>138</b></div>
+</div>
+<div class="viewinfo"><b>Next session</b>  set 1 starts from 148 timed sets: expected 46 s, rep 7 by 27 s</div>
+</div></div>
+</div>
+</section>
+
+<section class="alt">
+<div class="wrap">
+<div class="sec-head"><span class="eyebrow">The statistician</span><h2>Live, during every set</h2><p>When an activity's first set of the day starts, the trainer's statistician begins from the figures learnt for it, then adds each set as you stop it. The activity's record is updated and saved, so the history is always current.</p></div>
+<div class="grid g4">
+<div class="card"><span class="tag">Expected</span><h3>How long this set should take</h3><p class="muted">From your mean set time for the activity.</p></div>
+<div class="card"><span class="tag">Progress</span><h3>Where you are</h3><p class="muted">Seconds elapsed, the percentage of the expected time done, and the seconds remaining.</p></div>
+<div class="card"><span class="tag">Expected reps</span><h3>The rep you should be on</h3><p class="muted">From your pace per rep.</p></div>
+<div class="card"><span class="tag">Overrun</span><h3>Slower than usual</h3><p class="muted">The set is past its mean plus one standard deviation.</p></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<div class="sec-head"><span class="eyebrow">My Performance</span><h2>This week against last week, and your best</h2></div>
+<div class="grid g2">
+<div class="console"><div class="bar"><i></i><i></i><i></i><span>Excercised Body Performance</span></div>
+<div class="body" style="white-space:pre;line-height:1.7">Last 7 days, 08/12/2026 to 14/12/2026
+  Sessions    4
+  Activities  38
+  Reps        1,412
+  KGs         61,250.0
+  Minutes     214
+
+The 7 days before
+  Sessions 3,  Activities 29,  Reps 1,096
+  KGs 52,880.0,  Minutes 171
+
+<span style="color:var(--lime)">KGs this week  15.8 % on the week before</span></div></div>
+<div class="card">
+<span class="tag">Best Performance Stats</span>
+<h3>Averages, bests and how close you are</h3>
+<p class="muted"><b>Calc Stats</b> goes through every session date and works out:</p>
+<ul class="ticks">
+<li>average reps and kg per session</li>
+<li>your best kg and best reps, and the date of your best performance</li>
+<li>your average as a percentage of your best</li>
+<li>day totals for each date: activities, reps, kg and minutes</li>
+</ul>
+<p class="muted" style="margin:0">The examples on this page show the layout, not real data.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="alt">
+<div class="wrap split rev">
+<div>
+<span class="eyebrow">Audit</span>
+<h2 style="font-size:clamp(1.6rem,3vw,2.3rem);font-weight:850;margin:10px 0 16px">Every row, as you saw it</h2>
+<p class="muted">Each time a row's View Info is written, the row's values are kept with the statistician's figures at that moment and the text itself, under the session's own name. A run's results can always be read back exactly as they were on screen.</p>
+</div>
+<div class="tbl-wrap"><table class="tbl">
+<tr><th>Kept</th><th>Meaning</th></tr>
+<tr><td>Activityname, SetNo</td><td>the set</td></tr>
+<tr><td>RepsNo, RepKgNo</td><td>reps and kg per rep</td></tr>
+<tr><td>Start / Stop / TotalTime</td><td>the set's timing</td></tr>
+<tr><td>MachineType</td><td>the machine the set was done on</td></tr>
+<tr><td>Elapsed, Expected, Progress</td><td>the running set's figures</td></tr>
+<tr><td>Pace, MeanSet, SetsTimed</td><td>the activity's statistics</td></tr>
+<tr><td>InfoText</td><td>the View Info text itself</td></tr>
+</table></div>
+</div>
+</section>
+<section><div class="wrap"><div class="pager"><a href="trainer.html"><small>Previous</small>Trainer</a><a class="next" href="scripting.html"><small>Next</small>Scripting</a></div></div></section>
+<footer><div class="wrap"><div class="cols"><div><b style="color:var(--text)">Gymn Multi Trainer Pro</b><p>The gym session trainer built on UBS, the Universal Binding Service. A product of Quantum Dynamics Ltd.</p></div><div><h4>Training</h4><a href="sessions.html">Sessions</a><a href="activities.html">Activities</a><a href="progress.html">Progress</a><a href="trainer.html">Trainer</a></div><div><h4>Devices</h4><a href="heart-rate.html">Heart rate</a><a href="machines.html">Gym machines</a><a href="voice.html">Voice</a><a href="setup.html">Setup</a></div><div><h4>Built on UBS</h4><a href="scripting.html">Scripting</a><a href="remote.html">Remote use</a><a href="/iubss/">UBS Services Guide</a><a href="/iubss/services/aiagent/index.html">AI Agent</a></div></div><p style="margin-top:28px">&copy; Quantum Dynamics Ltd 2026. Gymn Multi Trainer Pro and UBS are products of Quantum Dynamics Ltd.</p></div></footer>
+</body>
+</html>

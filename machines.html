@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bluetooth gym machines - Gymn Multi Trainer Pro</title>
+<meta name="description" content="Gym machines over Bluetooth in Gymn Multi Trainer Pro: FTMS bikes, rowers, treadmills, cross trainers and climbers, power meters, cadence and running sensors, live views per machine, recordings and machine data kept with every set.">
+<link rel="canonical" href="https://quantum-dynamics-ltd.github.io/gymntrainerpro/machines.html">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="./"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#c6ff3d"/><path d="M5 22h7l3-9 5 16 4-11 3 4h8" fill="none" stroke="#07090d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Gymn Multi Trainer Pro<small>Quantum Dynamics Ltd</small></span></a><button class="menu-btn" onclick="document.querySelector('.nav').classList.toggle('open')" aria-label="Menu">Menu</button><nav class="nav"><a href="./">Home</a><a href="sessions.html">Sessions</a><a href="activities.html">Activities</a><a href="heart-rate.html">Heart Rate</a><a href="machines.html" class="on">Machines</a><a href="voice.html">Voice</a><a href="trainer.html">Trainer</a><a href="progress.html">Progress</a><a href="scripting.html">Scripting</a><a href="remote.html">Remote</a><a href="setup.html">Setup</a></nav></div></header>
+<section class="hero small">
+<div class="wrap">
+<span class="eyebrow">Gym machines</span>
+<h1>The machine's data, <span class="grad">in the set itself</span></h1>
+<p class="lead">Gymn Multi Trainer Pro connects to gym equipment over Bluetooth Low Energy, with no pairing needed. Power, cadence, speed, stroke rate, pace, distance and energy flow into the set you are timing and stay with it.</p>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<div class="sec-head"><span class="eyebrow">What connects</span><h2>Standard Bluetooth fitness services</h2><p>The machines are opened by their address through the standard Bluetooth services. A profile file describes every field, so supporting a new machine type means adding rows to the profile, not writing code.</p></div>
+<div class="grid g4">
+<div class="card"><span class="tag">FTMS &middot; 0x1826</span><h3>Fitness machines</h3><p class="muted">Bikes, rowers, treadmills, cross trainers, step and stair climbers.</p></div>
+<div class="card"><span class="tag">0x1818</span><h3>Cycling power</h3><p class="muted">Power meters on any bike.</p></div>
+<div class="card"><span class="tag">0x1816</span><h3>Speed and cadence</h3><p class="muted">Cadence and wheel rpm worked out from crank and wheel revolutions.</p></div>
+<div class="card"><span class="tag">0x1814</span><h3>Running</h3><p class="muted">Running speed and cadence sensors.</p></div>
+</div>
+</div>
+</section>
+
+<section class="alt">
+<div class="wrap split">
+<div>
+<span class="eyebrow">A busy gym</span>
+<h2 style="font-size:clamp(1.6rem,3vw,2.3rem);font-weight:850;margin:10px 0 16px">Several people, the same machines: choose yours</h2>
+<p class="muted">A scan lists every machine of the chosen kinds with its signal strength, nearest first. When more than one is found, nothing connects until you choose, so you never ride someone else's bike.</p>
+<ul class="ticks">
+<li><b>Scan</b> for 8 seconds, then pick your machine from the list</li>
+<li>Double-click to choose and connect in one step</li>
+<li>Your machine is remembered for next time</li>
+<li><b>Record</b> keeps every reading, then <b>Stop</b> saves and lists them</li>
+</ul>
+</div>
+<div class="console"><div class="bar"><i></i><i></i><i></i><span>Gymn Machine &middot; scan results</span></div>
+<div class="body">
+<div class="tbl-wrap" style="background:transparent;border:0"><table class="tbl">
+<tr><th>Machine</th><th>Type</th><th>Signal</th></tr>
+<tr><td>Rower 1</td><td>rower</td><td>-58 dBm</td></tr>
+<tr><td>Bike 3</td><td>bike</td><td>-64 dBm</td></tr>
+<tr><td>Bike 4</td><td>bike</td><td>-71 dBm</td></tr>
+<tr><td>Cross trainer</td><td>crosstrainer</td><td>-80 dBm</td></tr>
+</table></div>
+<div class="viewinfo">4 machines found - select yours, then Connect</div>
+</div></div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<div class="sec-head"><span class="eyebrow">Live views</span><h2>A display made for each machine</h2><p>The <b>Views</b> button puts the View Info panel under the sets list. Each activity's view is a short UBS script that writes the panel, and you can edit it in the Tools window. These views are supplied:</p></div>
+<div class="grid g3">
+<div class="card"><span class="tag">ROWINGMACHINE</span><h3>Rower</h3><p class="muted">Time, stroke rate (spm), pace per 500 m, power, distance and heart rate, with the stroke rate, pace and power right now.</p></div>
+<div class="card"><span class="tag">ERGOMETER</span><h3>Ergometer</h3><p class="muted">Time, stroke rate, power, distance and HR, with power, average power and energy in kcal right now.</p></div>
+<div class="card"><span class="tag">CYCLINGMACHINE</span><h3>Bike, power, cadence</h3><p class="muted">Time, power, cadence, speed, distance and HR, with power, cadence and speed right now.</p></div>
+<div class="card"><span class="tag">ELLIPTICAL</span><h3>Cross trainer</h3><p class="muted">Time, step rate, power, speed, distance and HR, with the resistance level right now.</p></div>
+<div class="card"><span class="tag">WEIGHT</span><h3>Weight equipment</h3><p class="muted">Activity, set, reps and kg, the seconds so far against those expected, progress %, pace per rep and mean set.</p></div>
+<div class="card"><span class="tag">EXERCISE</span><h3>Free exercise</h3><p class="muted">The same, without kg.</p></div>
+</div>
+<pre style="margin-top:24px"><code><span class="c">// The CYCLINGMACHINE view's live part: what the connected bike sends right now</span>
+<span class="k">if</span> (gymnbluetooth.connected &gt; <span class="n">0</span>) {
+  t = cat(t, <span class="s">'   now '</span>, picture.format(<span class="s">'@n4'</span>, gymnbluetooth.value(<span class="s">'power'</span>)), <span class="s">' W   '</span>,
+          picture.format(<span class="s">'@n3'</span>, gymnbluetooth.value(<span class="s">'cadence'</span>)), <span class="s">' rpm   '</span>,
+          picture.format(<span class="s">'@n5.1'</span>, gymnbluetooth.value(<span class="s">'speed'</span>)), <span class="s">' km/h'</span>);
+}
+TEXT1.text = t;</code></pre>
+</div>
+</section>
+
+<section class="alt">
+<div class="wrap">
+<div class="sec-head"><span class="eyebrow">Kept with every set</span><h2>Every field, every set</h2><p>While a set runs, the machine's values are sampled. When it stops, each field the machine sent becomes one row with its average, minimum, maximum, last value and sample count, linked to the set. Any machine's fields fit, in the way a FIT file keeps its values. The set row itself also keeps the machine type, average power, rate, speed, pace and distance.</p></div>
+<div class="grid g2">
+<pre><code>GYMNMACHINES.DEVICETYPES(<span class="s">'bike,power'</span>);
+GYMNMACHINES.SCAN(<span class="n">8</span>);
+GYMNMACHINES.CHOOSE(<span class="s">'Bike 3'</span>);    <span class="c">// name, address or row</span>
+GYMNMACHINES.CONNECT();
+s = GYMNMACHINES.STATE();         <span class="c">// 3 connected, 5 choose</span>
+
+p = GYMNMACHINEDATA.AVERAGE(<span class="s">'power'</span>);  <span class="c">// last set's average</span>
+GYMNMACHINEDATA.SAVE();</code></pre>
+<pre><code>r = gymnbluetooth.reading;
+<span class="c">// 'power=210|cadence=88|speed=31.5'</span>
+p = gymnbluetooth.value(<span class="s">'power'</span>);
+gymnbluetooth.record(<span class="n">1</span>);
+rows = gymnbluetooth.savexml(<span class="s">'C:\data\Ride '</span>);
+gymnbluetooth.record(<span class="n">0</span>);</code></pre>
+</div>
+<div class="callout c" style="margin-top:24px"><h3>Tested on a live ride</h3><p class="muted" style="margin:0">Test script GA22 scans the heart rate device and the bike, connects both by name, adds a Cycle Machine activity, then times a 60-second set and saves the machine data. All of it runs under window auto tasks, with nobody touching the mouse. It passed on 18 November 2026, showing time, power, cadence, speed, distance and heart rate in View Info.</p></div>
+</div>
+</section>
+<section><div class="wrap"><div class="pager"><a href="heart-rate.html"><small>Previous</small>Heart Rate</a><a class="next" href="voice.html"><small>Next</small>Voice</a></div></div></section>
+<footer><div class="wrap"><div class="cols"><div><b style="color:var(--text)">Gymn Multi Trainer Pro</b><p>The gym session trainer built on UBS, the Universal Binding Service. A product of Quantum Dynamics Ltd.</p></div><div><h4>Training</h4><a href="sessions.html">Sessions</a><a href="activities.html">Activities</a><a href="progress.html">Progress</a><a href="trainer.html">Trainer</a></div><div><h4>Devices</h4><a href="heart-rate.html">Heart rate</a><a href="machines.html">Gym machines</a><a href="voice.html">Voice</a><a href="setup.html">Setup</a></div><div><h4>Built on UBS</h4><a href="scripting.html">Scripting</a><a href="remote.html">Remote use</a><a href="/iubss/">UBS Services Guide</a><a href="/iubss/services/aiagent/index.html">AI Agent</a></div></div><p style="margin-top:28px">&copy; Quantum Dynamics Ltd 2026. Gymn Multi Trainer Pro and UBS are products of Quantum Dynamics Ltd.</p></div></footer>
+</body>
+</html>

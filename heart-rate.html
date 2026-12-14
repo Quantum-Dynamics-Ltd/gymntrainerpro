@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bluetooth heart rate and zones - Gymn Multi Trainer Pro</title>
+<meta name="description" content="Bluetooth heart rate in Gymn Multi Trainer Pro: scan and choose a device, live bpm coloured by zone, per-set average heart rate, two sampling intervals, time in each zone and saved samples.">
+<link rel="canonical" href="https://quantum-dynamics-ltd.github.io/gymntrainerpro/heart-rate.html">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="./"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#c6ff3d"/><path d="M5 22h7l3-9 5 16 4-11 3 4h8" fill="none" stroke="#07090d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Gymn Multi Trainer Pro<small>Quantum Dynamics Ltd</small></span></a><button class="menu-btn" onclick="document.querySelector('.nav').classList.toggle('open')" aria-label="Menu">Menu</button><nav class="nav"><a href="./">Home</a><a href="sessions.html">Sessions</a><a href="activities.html">Activities</a><a href="heart-rate.html" class="on">Heart Rate</a><a href="machines.html">Machines</a><a href="voice.html">Voice</a><a href="trainer.html">Trainer</a><a href="progress.html">Progress</a><a href="scripting.html">Scripting</a><a href="remote.html">Remote</a><a href="setup.html">Setup</a></nav></div></header>
+<section class="hero small">
+<div class="wrap">
+<span class="eyebrow">Heart rate</span>
+<h1>Your heart, <span class="grad-heart">in every set</span></h1>
+<p class="lead">Connect any Bluetooth heart rate device, such as a chest strap or a watch broadcasting heart rate (a Garmin fenix 6X Sapphire in testing). Every set records its own average heart rate, and the live reading is coloured by your zone.</p>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<div class="sec-head"><span class="eyebrow">Zones</span><h2>Five zones, Garmin colours</h2><p>The zones are percentages of your maximum heart rate. Set the maximum, choose 4 or 5 zones, and the HR button takes the colour of the zone you are in. The time you spend in each zone is added up as you train.</p></div>
+<div class="zones">
+<div class="z1">Warm Up<small>50&ndash;60%</small></div>
+<div class="z2">Easy<small>60&ndash;70%</small></div>
+<div class="z3">Aerobic<small>70&ndash;80%</small></div>
+<div class="z4">Threshold<small>80&ndash;90%</small></div>
+<div class="z5">Maximum<small>90&ndash;100%</small></div>
+</div>
+<p class="muted" style="margin-top:10px;font-size:.9rem">With 4 zones, Threshold runs from 80 to 100%.</p>
+</div>
+</section>
+
+<section class="alt">
+<div class="wrap split">
+<div>
+<span class="eyebrow">Connect</span>
+<h2 style="font-size:clamp(1.6rem,3vw,2.3rem);font-weight:850;margin:10px 0 16px">Scan, choose, connect</h2>
+<ul class="ticks">
+<li><b>Scan</b> looks for Bluetooth devices sending heart rate for 8 seconds</li>
+<li>Click a device to choose it, or double-click to choose and connect</li>
+<li>The chosen device is remembered for the next session</li>
+<li>With no device chosen, the first sensor advertising heart rate is used</li>
+<li><b>Connect on session start</b> connects as soon as the session window opens</li>
+<li>Everything runs in the background, so the window never waits on the sensor</li>
+</ul>
+</div>
+<div class="console"><div class="bar"><i></i><i></i><i></i><span>Heart Rate Controller</span></div>
+<div class="body">
+<div class="readout">
+<div class="hr"><small>Now</small><b>146</b></div>
+<div><small>Zone</small><b style="color:var(--z4)">4</b></div>
+<div class="rs"><small>Set average</small><b>138</b></div>
+</div>
+<div class="viewinfo">Connected fenix 6X Sapphire
+Max Heart Rate 185   Zones 5   Interval 1: 1 s   Interval 2: 60 s
+[x] Zone colours on the HR button   [x] Connect on session start</div>
+</div></div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<div class="sec-head"><span class="eyebrow">Samples</span><h2>A fine series and a coarse series</h2><p>Every reading goes into two programmable intervals at once, for example 1 second and 1 minute. When an interval's time has passed, its average is kept as a sample. That gives a detailed and an overall picture of the same workout, listed on the Heart Rate Data Metrics tab and charted on the Charts tab.</p></div>
+<div class="grid g3">
+<div class="card"><span class="tag">Per set</span><h3>Set average</h3><p class="muted">The readings taken while a set runs give the set's average heart rate. It is shown when the set stops and stored on the row.</p></div>
+<div class="card"><span class="tag">Per day</span><h3>Saved with the session</h3><p class="muted">The day's samples are saved in <code>heartratesession</code> under the session's date, and loaded again with it.</p></div>
+<div class="card"><span class="tag">Trainer</span><h3>Spoken and learnt</h3><p class="muted">The trainer can say the heart rate now, and the set's mean and peak. Learn keeps each activity's mean and peak heart rate.</p></div>
+</div>
+</div>
+</section>
+
+<section class="alt">
+<div class="wrap split rev">
+<div>
+<span class="eyebrow">Script it</span>
+<h2 style="font-size:clamp(1.6rem,3vw,2.3rem);font-weight:850;margin:10px 0 16px">Two script objects</h2>
+<p class="muted"><code>HRDEVICES</code> runs the scan and the connection, as the Devices tab does. <code>gymntrainerpro.heartrate</code> reads and sets everything else: state, bpm, zones, time in zone, samples, averages and the controller settings, which are saved as you change them.</p>
+</div>
+<pre><code>HRDEVICES.SCAN(8);                       <span class="c">// look for 8 seconds</span>
+n = HRDEVICES.COUNT();
+HRDEVICES.CHOOSE(<span class="s">'fenix 6X Sapphire'</span>);   <span class="c">// a name, address or row</span>
+HRDEVICES.CONNECT();
+s = HRDEVICES.STATE();                    <span class="c">// 3 = connected</span>
+
+b = gymntrainerpro.heartrate.bpm();
+z = gymntrainerpro.heartrate.zone();      <span class="c">// zone of the bpm now</span>
+t = gymntrainerpro.heartrate.timeinzone(<span class="n">4</span>);
+gymntrainerpro.heartrate.maxheartrate(<span class="n">185</span>);
+a = gymntrainerpro.heartrate.average(<span class="n">2</span>);  <span class="c">// interval 2's average</span></code></pre>
+</div>
+</section>
+<section><div class="wrap"><div class="pager"><a href="activities.html"><small>Previous</small>Activities</a><a class="next" href="machines.html"><small>Next</small>Machines</a></div></div></section>
+<footer><div class="wrap"><div class="cols"><div><b style="color:var(--text)">Gymn Multi Trainer Pro</b><p>The gym session trainer built on UBS, the Universal Binding Service. A product of Quantum Dynamics Ltd.</p></div><div><h4>Training</h4><a href="sessions.html">Sessions</a><a href="activities.html">Activities</a><a href="progress.html">Progress</a><a href="trainer.html">Trainer</a></div><div><h4>Devices</h4><a href="heart-rate.html">Heart rate</a><a href="machines.html">Gym machines</a><a href="voice.html">Voice</a><a href="setup.html">Setup</a></div><div><h4>Built on UBS</h4><a href="scripting.html">Scripting</a><a href="remote.html">Remote use</a><a href="/iubss/">UBS Services Guide</a><a href="/iubss/services/aiagent/index.html">AI Agent</a></div></div><p style="margin-top:28px">&copy; Quantum Dynamics Ltd 2026. Gymn Multi Trainer Pro and UBS are products of Quantum Dynamics Ltd.</p></div></footer>
+</body>
+</html>

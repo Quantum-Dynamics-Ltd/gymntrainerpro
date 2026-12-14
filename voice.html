@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hands-free voice commands - Gymn Multi Trainer Pro</title>
+<meta name="description" content="Spoken commands in Gymn Multi Trainer Pro: offline speech recognition, commands that press buttons and fill fields, speak-back in Swedish or English, voice profiles and speaking levels.">
+<link rel="canonical" href="https://quantum-dynamics-ltd.github.io/gymntrainerpro/voice.html">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="./"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#c6ff3d"/><path d="M5 22h7l3-9 5 16 4-11 3 4h8" fill="none" stroke="#07090d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Gymn Multi Trainer Pro<small>Quantum Dynamics Ltd</small></span></a><button class="menu-btn" onclick="document.querySelector('.nav').classList.toggle('open')" aria-label="Menu">Menu</button><nav class="nav"><a href="./">Home</a><a href="sessions.html">Sessions</a><a href="activities.html">Activities</a><a href="heart-rate.html">Heart Rate</a><a href="machines.html">Machines</a><a href="voice.html" class="on">Voice</a><a href="trainer.html">Trainer</a><a href="progress.html">Progress</a><a href="scripting.html">Scripting</a><a href="remote.html">Remote</a><a href="setup.html">Setup</a></nav></div></header>
+<section class="hero small">
+<div class="wrap">
+<span class="eyebrow">Voice</span>
+<h1>Hands on the bar, <span class="grad">voice on the app</span></h1>
+<p class="lead">Turn voice commands on and Gymn Multi Trainer Pro listens for its command words. Recognition runs on the PC with a local speech model, so it needs no internet. Each word it hears can be spoken back to you, in Swedish or English.</p>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<div class="sec-head"><span class="eyebrow">Command words</span><h2>Say the button, it presses the button</h2><p>Toolbar commands press their buttons. Session commands go to the session window, the same way the toolbar sends them. Start and Stop act only when the button is in that state.</p></div>
+<div class="grid g3">
+<div class="card"><span class="tag">Sets</span><div class="chips"><span class="chip l">START</span><span class="chip l">STOP</span><span class="chip l">NEW ACTIVITIES SET</span><span class="chip l">NEW SET ACTIVITY</span><span class="chip l">NEW MULTI SET</span><span class="chip l">MY SESSIONS</span></div></div>
+<div class="card"><span class="tag">Weights</span><div class="chips"><span class="chip a">TAG ACTIVITY</span><span class="chip a">COPY REPS</span><span class="chip a">PASTE REPS</span><span class="chip a">UPDATE SETS</span><span class="chip a">INCREMENT ON</span><span class="chip a">INCREMENT OFF</span></div></div>
+<div class="card"><span class="tag">Moving</span><div class="chips"><span class="chip c">NEXT ACTIVITY</span><span class="chip c">PREVIOUS ACTIVITY</span><span class="chip c">UP</span><span class="chip c">DOWN</span></div></div>
+<div class="card"><span class="tag">Session</span><div class="chips"><span class="chip">SAVE SESSION</span><span class="chip">GET SESSION</span><span class="chip">CALCULATE TOTALS</span><span class="chip">CLOSE SESSION</span><span class="chip">GYM SESSION</span><span class="chip">GYM ACTIVITIES</span></div></div>
+<div class="card"><span class="tag">Heart rate &amp; tabs</span><div class="chips"><span class="chip h">HEART RATE CONNECT</span><span class="chip h">HEART RATE DISCONNECT</span><span class="chip">SHOW GYM</span><span class="chip">SHOW TRAINING</span><span class="chip">SHOW HEART RATE</span><span class="chip">SHOW PERFORMANCE</span><span class="chip">SHOW OPTIONS</span><span class="chip">SHOW WORKOUTS</span></div></div>
+<div class="card"><span class="tag">Fields &amp; numbers</span><div class="chips"><span class="chip l">REPS</span><span class="chip l">WEIGHT</span><span class="chip l">SET</span><span class="chip l">REST</span><span class="chip l">MAX HEART RATE</span><span class="chip">ENTER</span><span class="chip">DONE</span><span class="chip">CLEAR</span><span class="chip">CANCEL</span><span class="chip c">numbers</span></div></div>
+</div>
+</div>
+</section>
+
+<section class="alt">
+<div class="wrap split">
+<div>
+<span class="eyebrow">Fields by voice</span>
+<h2 style="font-size:clamp(1.6rem,3vw,2.3rem);font-weight:850;margin:10px 0 16px">Pick a field, then talk to it</h2>
+<p class="muted">Say a field name to pick it: REPS, WEIGHT, SET, REST or MAX HEART RATE. Then UP and DOWN step it by its own step, and a number fills it, exactly as typing would. The row is saved as you go, and the field stays picked until you say DONE.</p>
+</div>
+<div class="console"><div class="bar"><i></i><i></i><i></i><span>What you say &rarr; what happens</span></div>
+<div class="body" style="line-height:2">
+<span style="color:var(--lime)">"Next activity"</span> &rarr; the next row is selected<br>
+<span style="color:var(--lime)">"Weight"</span> &rarr; the kg spinner is picked<br>
+<span style="color:var(--lime)">"One two five"</span> &rarr; 125 kg, row saved<br>
+<span style="color:var(--lime)">"Up"</span> &rarr; stepped to the next weight<br>
+<span style="color:var(--lime)">"Reps"</span> &rarr; the reps spinner is picked<br>
+<span style="color:var(--lime)">"Eight"</span> &rarr; 8 reps, row saved<br>
+<span style="color:var(--lime)">"Done"</span> &rarr; no field picked<br>
+<span style="color:var(--lime)">"Start"</span> &rarr; the set starts
+</div></div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<div class="sec-head"><span class="eyebrow">Offline speech</span><h2>Models that run on the PC</h2></div>
+<div class="grid g3">
+<div class="card"><div class="icon v"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v5"/></svg></div><h3>Listening</h3><p class="muted">A streaming sherpa-onnx zipformer model hears the command words on a thread of its own. The Tools button's tip shows what it is doing: loading the model, listening, the last word heard, or why it stopped.</p></div>
+<div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11v2a2 2 0 0 0 2 2h2l5 4V5L7 9H5a2 2 0 0 0-2 2zM16 8a5 5 0 0 1 0 8"/></svg></div><h3>Speaking</h3><p class="muted">Piper voices speak back: Swedish (Lisa as standard, Alma as well) and English (Cori). Each language has a phrasebook of what is said for each command.</p></div>
+<div class="card"><div class="icon c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div><h3>Voice profiles</h3><p class="muted">A voice trainer profile for each person corrects the words their speech tends to be heard as, before they are matched to commands.</p></div>
+</div>
+</div>
+</section>
+
+<section class="alt">
+<div class="wrap split rev">
+<div>
+<span class="eyebrow">Tools window</span>
+<h2 style="font-size:clamp(1.6rem,3vw,2.3rem);font-weight:850;margin:10px 0 16px">Tune the voice for a loud gym</h2>
+<ul class="ticks">
+<li><b>Voice commands on</b>: start or stop listening, remembered between runs</li>
+<li><b>Voices</b>: every voice of each language, with the one in use marked</li>
+<li><b>Volume</b> 0.1&times; to 4&times;, louder with the peaks limited</li>
+<li><b>Lift</b>: a soft limiter that raises the quieter syllables</li>
+<li><b>Speed</b>: the speaking rate</li>
+<li><b>Play Test</b>: a command spoken back with the levels set</li>
+</ul>
+</div>
+<pre><code>gymntrainerpro.voice.on(<span class="n">1</span>);            <span class="c">// start listening</span>
+gymntrainerpro.voice.speakback(<span class="n">1</span>);
+gymntrainerpro.voice.language(<span class="s">'en'</span>);
+gymntrainerpro.voice.say(<span class="s">'Leg press is next.'</span>);
+
+speech.talkwords = <span class="n">6</span>;                   <span class="c">// speech.dll's own settings</span>
+voices.select(<span class="s">'vits-piper-sv_SE-lisa-medium'</span>);</code></pre>
+</div>
+</section>
+<section><div class="wrap"><div class="pager"><a href="machines.html"><small>Previous</small>Machines</a><a class="next" href="trainer.html"><small>Next</small>Trainer</a></div></div></section>
+<footer><div class="wrap"><div class="cols"><div><b style="color:var(--text)">Gymn Multi Trainer Pro</b><p>The gym session trainer built on UBS, the Universal Binding Service. A product of Quantum Dynamics Ltd.</p></div><div><h4>Training</h4><a href="sessions.html">Sessions</a><a href="activities.html">Activities</a><a href="progress.html">Progress</a><a href="trainer.html">Trainer</a></div><div><h4>Devices</h4><a href="heart-rate.html">Heart rate</a><a href="machines.html">Gym machines</a><a href="voice.html">Voice</a><a href="setup.html">Setup</a></div><div><h4>Built on UBS</h4><a href="scripting.html">Scripting</a><a href="remote.html">Remote use</a><a href="/iubss/">UBS Services Guide</a><a href="/iubss/services/aiagent/index.html">AI Agent</a></div></div><p style="margin-top:28px">&copy; Quantum Dynamics Ltd 2026. Gymn Multi Trainer Pro and UBS are products of Quantum Dynamics Ltd.</p></div></footer>
+</body>
+</html>
