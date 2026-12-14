@@ -177,3 +177,20 @@ footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:28px}
 footer h4{color:var(--text);margin:0 0 10px;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase}
 footer a{color:var(--muted);display:block;padding:2px 0}
 @media (max-width:800px){footer .cols{grid-template-columns:1fr 1fr}}
+
+/* ---------- inline code never splits ---------- */
+p code,li code,td code,.sec-head code{white-space:nowrap}
+
+/* ---------- Tools window mock ---------- */
+.tabs-mock{background:#05080c;border:1px solid var(--line);border-radius:14px;overflow:hidden;max-width:760px}
+.tabbar{display:flex;gap:2px;background:var(--panel2);border-bottom:1px solid var(--line);padding:8px 10px 0}
+.tabbar span{padding:8px 18px;border-radius:10px 10px 0 0;color:var(--muted);font-weight:700;font-size:.9rem}
+.tabbar span.on{background:#05080c;color:var(--lime);border:1px solid var(--line);border-bottom-color:#05080c;margin-bottom:-1px}
+.tabbody{padding:20px}
+.chk{display:inline-flex;align-items:center;gap:10px;font-weight:800}
+.chk i{width:18px;height:18px;border-radius:5px;background:var(--lime);position:relative}
+.chk i::after{content:"";position:absolute;left:5px;top:2px;width:5px;height:9px;border-right:2px solid #07090d;border-bottom:2px solid #07090d;transform:rotate(45deg)}
+.slider{display:grid;grid-template-columns:80px 1fr 70px;align-items:center;gap:14px;margin:10px 0}
+.slider .track{height:8px;border-radius:99px;background:var(--panel2);border:1px solid var(--line);overflow:hidden}
+.slider .track div{height:100%;background:linear-gradient(90deg,var(--lime),var(--cyan))}
+.slider span{font-family:var(--mono);color:var(--muted);font-size:.85rem}

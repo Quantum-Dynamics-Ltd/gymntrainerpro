@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Tools window - Gymn Multi Trainer Pro</title>
+<meta name="description" content="The Gymn Multi Trainer Pro Tools window: the Voice tab (voices, volume, lift, speed, play test), the Curator tab (the narration tree, templates and View Info displays, edited in place) and the Learn tab (statistics learnt from every saved session).">
+<link rel="canonical" href="https://quantum-dynamics-ltd.github.io/gymntrainerpro/tools.html">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="./"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#c6ff3d"/><path d="M5 22h7l3-9 5 16 4-11 3 4h8" fill="none" stroke="#07090d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Gymn Multi Trainer Pro<small>Quantum Dynamics Ltd</small></span></a><button class="menu-btn" onclick="document.querySelector('.nav').classList.toggle('open')" aria-label="Menu">Menu</button><nav class="nav"><a href="./">Home</a><a href="sessions.html">Sessions</a><a href="activities.html">Activities</a><a href="heart-rate.html">Heart Rate</a><a href="machines.html">Machines</a><a href="voice.html">Voice</a><a href="trainer.html">Trainer</a><a href="tools.html" class="on">Tools</a><a href="progress.html">Progress</a><a href="scripting.html">Scripting</a><a href="remote.html">Remote</a><a href="setup.html">Setup</a></nav></div></header>
+<section class="hero small">
+<div class="wrap">
+<span class="eyebrow">Tools</span>
+<h1>One window to <span class="grad">tune voice, narration and learning</span></h1>
+<p class="lead">The <b>Tools</b> button on the main toolbar opens the Tools window. It has three tabs. <b>Voice</b> is the voice you hear and how it sounds. <b>Curator</b> is everything the trainer says and every View Info display. <b>Learn</b> teaches the program from your whole training history. Every setting is kept between runs.</p>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<div class="sec-head"><span class="eyebrow">At a glance</span><h2>The Tools window</h2><p>It opens beside your session in a window of its own, and only one Tools window is ever open. While voice commands are on, the Tools button's tip on the toolbar shows what the listener is doing.</p></div>
+<div class="tabs-mock">
+<div class="tabbar"><span class="on">Voice</span><span>Curator</span><span>Learn</span></div>
+<div class="tabbody">
+<label class="chk"><i></i>Voice commands on</label>
+<div class="tbl-wrap" style="margin:14px 0"><table class="tbl">
+<tr><th>Voice</th><th>Language</th><th>In use</th></tr>
+<tr><td>vits-piper-sv_SE-lisa-medium</td><td>Swedish</td><td>Yes</td></tr>
+<tr><td>vits-piper-sv_SE-alma-medium</td><td>Swedish</td><td></td></tr>
+<tr><td>vits-piper-en_GB-cori-high</td><td>English</td><td></td></tr>
+</table></div>
+<div class="slider"><b>Volume</b><div class="track"><div style="width:24%"></div></div><span>1.00 x</span></div>
+<div class="slider"><b>Lift</b><div class="track"><div style="width:40%"></div></div><span>2.00</span></div>
+<div class="slider"><b>Speed</b><div class="track"><div style="width:33%"></div></div><span>1.00 x</span></div>
+<div class="cta" style="margin-top:16px"><span class="btn">Select Voice</span><span class="btn">Play Test</span></div>
+</div>
+</div>
+<p class="muted" style="margin-top:12px;font-size:.88rem">A mock-up of the Voice tab. The voices listed are the ones in the program's speech models folder.</p>
+</div>
+</section>
+
+<section class="alt">
+<div class="wrap">
+<div class="sec-head"><span class="eyebrow">Tab 1</span><h2>Voice: what you hear, and how</h2></div>
+<div class="grid g3">
+<div class="card"><div class="icon v"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v5"/></svg></div><h3>Voice commands on</h3><p class="muted">Starts or stops listening. The choice is saved, so listening starts by itself next time.</p></div>
+<div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div><h3>Voices</h3><p class="muted">Every voice of the program's languages, with its language and the one in use marked. Choose one and press <b>Select Voice</b>: the voice and its language are kept, and commands are spoken back with it from then on.</p></div>
+<div class="card"><div class="icon a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5L6 9H2v6h4l5 4V5zM15.5 8.5a5 5 0 0 1 0 7"/></svg></div><h3>Play Test</h3><p class="muted">Speaks a command back ("Next activity") in the language in use, with the levels you have set, so you can hear the change at once.</p></div>
+</div>
+<div class="grid g3" style="margin-top:18px">
+<div class="card"><span class="tag">Volume &middot; 0.10&times; to 4.00&times;</span><h3>Loud enough for the gym</h3><p class="muted">1.00 is full volume. Above it, speech gets louder with the peaks limited, so it carries over music and machines without clipping.</p></div>
+<div class="card"><span class="tag">Lift &middot; 0 to 5.00</span><h3>Every syllable heard</h3><p class="muted">A soft limiter that raises the quieter syllables, so the ends of words aren't lost. 0 turns it off.</p></div>
+<div class="card"><span class="tag">Speed &middot; 0.50&times; to 2.00&times;</span><h3>Your pace</h3><p class="muted">The speaking rate. Faster keeps announcements short between reps.</p></div>
+</div>
+<p class="muted" style="margin-top:18px">Each slider is saved and used from the next statement spoken. See <a href="voice.html">Voice</a> for the commands themselves.</p>
+</div>
+</section>
+
+<section>
+<div class="wrap split">
+<div>
+<span class="eyebrow">Tab 2</span>
+<h2 style="font-size:clamp(1.6rem,3vw,2.3rem);font-weight:850;margin:10px 0 16px">Curator: the trainer's script, as a tree</h2>
+<p class="muted">The Curator tab shows the whole narration as one property tree you edit in place. Double-click a value, or press Enter, and an editor opens in the cell: text, number, spinner, a choice, or yes and no.</p>
+<ul class="ticks">
+<li><b>Event points</b>: SETSTARTED, SETPROGRESS, SETSTOPPED, RESTSTARTED, RESTENDED and SETRESTARTED, each with its description</li>
+<li><b>Bodies</b>: the scripts that run at each point, and their key words</li>
+<li><b>Facts</b>: all 32 facts passed to each point, each with a test value</li>
+<li><b>Trainer templates</b>: the narration for each activity kind (weight, exercise, revs, timed)</li>
+<li><b>Extended views</b>: the EXTENDVIEWS table, with each machine's View Info display script</li>
+</ul>
+</div>
+<div class="console"><div class="bar"><i></i><i></i><i></i><span>Curator &middot; Narration</span></div>
+<div class="body" style="line-height:1.85;white-space:pre">Narration
+ &#9662; <span style="color:var(--lime)">GYMNWINDOW.SETSTOPPED</span>
+     Description   A set stops
+   &#9662; Bodies
+       stop       <span style="color:var(--dim)">trainer.say('Bra jobbat ...')</span>
+   &#9662; Facts
+       SETS       <span style="color:var(--amber)">1</span>
+       TOTALKG    <span style="color:var(--amber)">1200</span>
+       SETSECONDS <span style="color:var(--amber)">8</span>
+ &#9656; <span style="color:var(--lime)">GYMNWINDOW.SETPROGRESS</span>
+ &#9656; <span style="color:var(--cyan)">Templates</span>  WEIGHT  EXERCISE  REVS  TIMED
+ &#9656; <span style="color:var(--cyan)">EXTENDVIEWS</span>  ROWINGMACHINE  CYCLINGMACHINE ...</div></div>
+</div>
+</section>
+
+<section class="alt">
+<div class="wrap">
+<div class="grid g4">
+<div class="card"><span class="tag">Show</span><h3>Rebuild the tree</h3><p class="muted">The tree is built again. It also refreshes by itself when the narration changes elsewhere, for example from a script.</p></div>
+<div class="card"><span class="tag">Test</span><h3>Hear it now</h3><p class="muted">The selected event point is raised with the test values of its facts, so its bodies run and speak exactly as they will in a set.</p></div>
+<div class="card"><span class="tag">Save</span><h3>Keep your narration</h3><p class="muted">Saves the event points, bodies and facts, the trainer templates and the extended views, in APPSCRIPTS.</p></div>
+<div class="card"><span class="tag">Load</span><h3>Go back</h3><p class="muted">Reloads the saved narration, templates and views. The session's views are rebuilt on the next timer pass.</p></div>
+</div>
+<p class="muted" style="margin-top:18px">What the trainer says and when is explained on the <a href="trainer.html">Trainer</a> page. The live displays are on <a href="machines.html">Machines</a>.</p>
+</div>
+</section>
+
+<section>
+<div class="wrap split rev">
+<div>
+<span class="eyebrow">Tab 3</span>
+<h2 style="font-size:clamp(1.6rem,3vw,2.3rem);font-weight:850;margin:10px 0 16px">Learn: your whole history in one press</h2>
+<p class="muted">"Learn reads every saved session. Each activity's timing, pace and heart rate are kept with the activity, and its reps and kg that are 0 are filled from its past sets."</p>
+<ul class="ticks">
+<li><b>Fill 0 reps and kg with the</b> <b>Median</b> or <b>Mean</b> of your past sets. The choice is kept and used at the next Learn, and whenever an activity is added</li>
+<li><b>Learn</b> runs on a worker thread of its own, so the program carries on while it works. The button shows <i>Learning ...</i> until it is done</li>
+<li>When it finishes, the result is written into every activity and saved</li>
+</ul>
+</div>
+<div class="console"><div class="bar"><i></i><i></i><i></i><span>Tools &middot; Learn</span></div>
+<div class="body">
+<div style="margin-bottom:12px">Fill 0 reps and kg with the&nbsp; <span class="chip l">(&bull;) Median</span> <span class="chip">( ) Mean</span></div>
+<span class="btn primary" style="display:inline-flex">Learn</span>
+<div class="viewinfo" style="margin-top:14px">212 sessions, 4,815 sets, 31 activities, median</div>
+<p class="muted" style="font-family:var(--font);font-size:.8rem;margin:10px 0 0">Figures illustrative.</p>
+</div></div>
+</div>
+</section>
+
+<section class="alt">
+<div class="wrap split">
+<div>
+<span class="eyebrow">Script it</span>
+<h2 style="font-size:clamp(1.6rem,3vw,2.3rem);font-weight:850;margin:10px 0 16px">The Tools window is a script object too</h2>
+<p class="muted">The window is bound as <code>gymntools</code>, and every control on it is reachable by name: the voice check, voices list, sliders, buttons, tabs and the Median or Mean option. Saved event macros can run when it opens (GYMNTOOLS), timed tasks run on its timer, and a script can close it. The voices and the narration also have script objects of their own, <code>voices</code> and <code>curator</code>.</p>
+</div>
+<pre><code>gymntools.SHEETTools.selecttab(<span class="n">2</span>);        <span class="c">// the Curator tab</span>
+t = gymntools.SHEETTools.choicefeq;        <span class="c">// the tab in focus</span>
+
+n = voices.name(<span class="n">1</span>);  l = voices.language(<span class="n">1</span>);
+voices.select(<span class="s">'vits-piper-sv_SE-lisa-medium'</span>);
+voices.say(<span class="s">'Hej, det h&auml;r &auml;r Lisa.'</span>);
+
+a = curator.addbody(<span class="s">'SETSTOPPED'</span>,<span class="s">'stop'</span>,
+      <span class="s">"s = trainer.sets; trainer.say('Set ' .. s .. ' done.');"</span>);
+curator.save(<span class="s">'Gymn'</span>);
+gymntools.close();</code></pre>
+</div>
+</section>
+<section><div class="wrap"><div class="pager"><a href="trainer.html"><small>Previous</small>Trainer</a><a class="next" href="progress.html"><small>Next</small>Progress</a></div></div></section>
+<footer><div class="wrap"><div class="cols"><div><b style="color:var(--text)">Gymn Multi Trainer Pro</b><p>The gym session trainer built on UBS, the Universal Binding Service. A product of Quantum Dynamics Ltd.</p></div><div><h4>Training</h4><a href="sessions.html">Sessions</a><a href="activities.html">Activities</a><a href="progress.html">Progress</a><a href="trainer.html">Trainer</a></div><div><h4>Devices</h4><a href="heart-rate.html">Heart rate</a><a href="machines.html">Gym machines</a><a href="voice.html">Voice</a><a href="tools.html">Tools</a><a href="setup.html">Setup</a></div><div><h4>Built on UBS</h4><a href="scripting.html">Scripting</a><a href="remote.html">Remote use</a><a href="/iubss/">UBS Services Guide</a><a href="/iubss/services/aiagent/index.html">AI Agent</a></div></div><p style="margin-top:28px">&copy; Quantum Dynamics Ltd 2026. Gymn Multi Trainer Pro and UBS are products of Quantum Dynamics Ltd.</p></div></footer>
+</body>
+</html>

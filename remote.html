@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="./"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#c6ff3d"/><path d="M5 22h7l3-9 5 16 4-11 3 4h8" fill="none" stroke="#07090d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Gymn Multi Trainer Pro<small>Quantum Dynamics Ltd</small></span></a><button class="menu-btn" onclick="document.querySelector('.nav').classList.toggle('open')" aria-label="Menu">Menu</button><nav class="nav"><a href="./">Home</a><a href="sessions.html">Sessions</a><a href="activities.html">Activities</a><a href="heart-rate.html">Heart Rate</a><a href="machines.html">Machines</a><a href="voice.html">Voice</a><a href="trainer.html">Trainer</a><a href="progress.html">Progress</a><a href="scripting.html">Scripting</a><a href="remote.html" class="on">Remote</a><a href="setup.html">Setup</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="./"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#c6ff3d"/><path d="M5 22h7l3-9 5 16 4-11 3 4h8" fill="none" stroke="#07090d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Gymn Multi Trainer Pro<small>Quantum Dynamics Ltd</small></span></a><button class="menu-btn" onclick="document.querySelector('.nav').classList.toggle('open')" aria-label="Menu">Menu</button><nav class="nav"><a href="./">Home</a><a href="sessions.html">Sessions</a><a href="activities.html">Activities</a><a href="heart-rate.html">Heart Rate</a><a href="machines.html">Machines</a><a href="voice.html">Voice</a><a href="trainer.html">Trainer</a><a href="tools.html">Tools</a><a href="progress.html">Progress</a><a href="scripting.html">Scripting</a><a href="remote.html" class="on">Remote</a><a href="setup.html">Setup</a></nav></div></header>
 <section class="hero small">
 <div class="wrap">
 <span class="eyebrow">Remote use</span>
@@ -32,7 +32,6 @@
 <div class="diagram" style="margin-top:12px">
 <div class="node" style="grid-column:3;border-color:var(--lime)"><b>Gymn Multi Trainer Pro</b><small>driven by the job's UBS script</small></div>
 </div>
-<div class="callout" style="margin-top:28px"><h3>Tested</h3><p class="muted" style="margin:0">This route has been tested from Telegram, and the HTTP 64-bit server has been tested driving local Clarion applications.</p></div>
 </div>
 </section>
 
@@ -52,7 +51,7 @@
 <div>
 <span class="eyebrow">Jobs</span>
 <h2 style="font-size:clamp(1.6rem,3vw,2.3rem);font-weight:850;margin:10px 0 16px">Post a job, get the result</h2>
-<p class="muted">A job is a UBS script on the server. Post it and it runs, and its result is fetched by job number. The script drives Gymn Multi Trainer Pro the same way the test scripts do: opening the session, adding activities, starting and stopping sets, reading totals and heart rate.</p>
+<p class="muted">A job is a UBS script on the server. Post it and it runs, and its result is fetched by job number. The script drives Gymn Multi Trainer Pro: opening the session, adding activities, starting and stopping sets, reading totals and heart rate.</p>
 <ul class="ticks">
 <li><code>POST /job/&lt;script&gt;</code> runs a job</li>
 <li><code>GET /job/&lt;n&gt;</code> returns its result (waits up to 90 seconds)</li>
@@ -94,6 +93,6 @@ job.result = cat(<span class="s">'Sets '</span>, r, <span class="s">'  kg '</spa
 </div>
 </section>
 <section><div class="wrap"><div class="pager"><a href="scripting.html"><small>Previous</small>Scripting</a><a class="next" href="setup.html"><small>Next</small>Setup</a></div></div></section>
-<footer><div class="wrap"><div class="cols"><div><b style="color:var(--text)">Gymn Multi Trainer Pro</b><p>The gym session trainer built on UBS, the Universal Binding Service. A product of Quantum Dynamics Ltd.</p></div><div><h4>Training</h4><a href="sessions.html">Sessions</a><a href="activities.html">Activities</a><a href="progress.html">Progress</a><a href="trainer.html">Trainer</a></div><div><h4>Devices</h4><a href="heart-rate.html">Heart rate</a><a href="machines.html">Gym machines</a><a href="voice.html">Voice</a><a href="setup.html">Setup</a></div><div><h4>Built on UBS</h4><a href="scripting.html">Scripting</a><a href="remote.html">Remote use</a><a href="/iubss/">UBS Services Guide</a><a href="/iubss/services/aiagent/index.html">AI Agent</a></div></div><p style="margin-top:28px">&copy; Quantum Dynamics Ltd 2026. Gymn Multi Trainer Pro and UBS are products of Quantum Dynamics Ltd.</p></div></footer>
+<footer><div class="wrap"><div class="cols"><div><b style="color:var(--text)">Gymn Multi Trainer Pro</b><p>The gym session trainer built on UBS, the Universal Binding Service. A product of Quantum Dynamics Ltd.</p></div><div><h4>Training</h4><a href="sessions.html">Sessions</a><a href="activities.html">Activities</a><a href="progress.html">Progress</a><a href="trainer.html">Trainer</a></div><div><h4>Devices</h4><a href="heart-rate.html">Heart rate</a><a href="machines.html">Gym machines</a><a href="voice.html">Voice</a><a href="tools.html">Tools</a><a href="setup.html">Setup</a></div><div><h4>Built on UBS</h4><a href="scripting.html">Scripting</a><a href="remote.html">Remote use</a><a href="/iubss/">UBS Services Guide</a><a href="/iubss/services/aiagent/index.html">AI Agent</a></div></div><p style="margin-top:28px">&copy; Quantum Dynamics Ltd 2026. Gymn Multi Trainer Pro and UBS are products of Quantum Dynamics Ltd.</p></div></footer>
 </body>
 </html>
